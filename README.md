@@ -140,3 +140,35 @@ Tem uma ideia de skill? Veja [como criar uma skill](skills/README.md) e abra um 
 O DIO Agent foi criado para acompanhar você nos Bootcamps e Formações da DIO. A ideia é simples: aprender na era da IA fica mais fácil quando você tem um mentor disponível a qualquer hora.
 
 Bons estudos, e vem com a gente. 🚀
+
+## Especialização: Análise de Vulnerabilidades
+
+Este fork do DIO Agent foi personalizado para atuar também como mentor de cibersegurança, auxiliando estudantes na identificação, compreensão e correção de vulnerabilidades.
+
+### O que foi desenvolvido
+
+- **Skill de análise de vulnerabilidades:** metodologia para identificar falhas, avaliar riscos e recomendar correções.
+- **Base de conhecimento em segurança:** conceitos de vulnerabilidade, ameaça, risco, tríade CIA e boas práticas.
+- **Personalidade especializada:** orientações para ensinar cibersegurança com responsabilidade, clareza e foco defensivo.
+- **Integração com AGENTS.md:** registro da nova Skill e da base de conhecimento para orientar o agente.
+
+### Arquivos adicionados ou modificados
+
+- `skills/vulnerability-analysis/SKILL.md`
+- `skills/vulnerability-analysis/README.md`
+- `agent/knowledge/security-basics.md`
+- `agent/persona.md`
+- `AGENTS.md`
+
+### Como utilizar
+
+1. Baixe ou clone este repositório.
+2. Abra a pasta do projeto em um ambiente compatível com agentes de IA.
+3. Configure o ambiente conforme a documentação do harness escolhido.
+4. Solicite ao agente uma análise de vulnerabilidade em um laboratório ou sistema autorizado.
+
+### Melhoria proposta
+
+A principal melhoria é transformar o agente em um mentor capaz de orientar uma análise estruturada, considerando contexto, evidências, impacto, probabilidade, severidade e medidas corretivas.
+
+O agente deve priorizar a prevenção, a autorização e a validação das correções, evitando recomendações de exploração sem compreender o cenário.
